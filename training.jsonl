@@ -1,0 +1,10 @@
+{"input": "AC leaking, near City Mall, morning", "output": {"problem": "AC leaking", "landmark": "near City Mall", "slot": "09-11", "intent": "details"}}
+{"input": "फ्रिज ठंडा नहीं हो रहा, मंदिर के पास, सुबह", "output": {"problem": "फ्रिज ठंडा नहीं हो रहा", "landmark": "मंदिर के पास", "slot": "09-11", "intent": "details"}}
+{"input": "Washer stopped, opposite school, evening", "output": {"problem": "Washer stopped", "landmark": "opposite school", "slot": "16-18", "intent": "details"}}
+{"input": "टीवी बंद है, बैंक के सामने, शाम", "output": {"problem": "टीवी बंद है", "landmark": "बैंक के सामने", "slot": "16-18", "intent": "details"}}
+{"input": "Oven not heating, behind post office, afternoon", "output": {"problem": "Oven not heating", "landmark": "behind post office", "slot": "14-16", "intent": "details"}}
+{"input": "AC लीक हो रहा है, पार्क के पास, दोपहर", "output": {"problem": "AC लीक हो रहा है", "landmark": "पार्क के पास", "slot": "11-13", "intent": "details"}}
+{"input": "Actually, I will not be home", "output": {"problem": null, "landmark": null, "slot": null, "intent": "absent"}}
+{"input": "शायद दोपहर के बाद", "output": {"problem": null, "landmark": null, "slot": null, "intent": "unclear"}}
+{"input": "I smell burning", "output": {"problem": "I smell burning", "landmark": null, "slot": null, "intent": "urgent"}}
+{"input": "Do not call me again", "output": {"problem": null, "landmark": null, "slot": null, "intent": "stop"}}
